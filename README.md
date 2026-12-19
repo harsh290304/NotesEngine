@@ -371,3 +371,8 @@ NotesEngine/
 NotesEngine is built around one principle: answers should stay close to the notes. Retrieval brings back source chunks with page metadata, reranking narrows the context, and generation is prompted to quote relevant lines before explaining. When the system does not have enough information, it should clarify, stay partial, or reject the query instead of inventing unsupported details.
 
 The result is a study assistant that behaves less like a generic chatbot and more like a careful reader sitting on top of your own material.
+
+
+## Project Maintenance
+
+Maintained and updated by Harsh Kumar Singh.
